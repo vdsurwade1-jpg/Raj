@@ -1,0 +1,5 @@
+{
+  "name": "Gold's Gym Jalgaon",
+  "description": "Premium fitness center in Jalgaon offering world-class equipment and expert training.",
+  "requestFramePermissions": ["geolocation"]
+}
